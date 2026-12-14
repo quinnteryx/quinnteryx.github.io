@@ -9,12 +9,18 @@
 </head>
 <body>
 
+  <!-- header n disclaimer -->
   <header id="toppage">
+    <p class="header-tag"><strong>Career &amp; Technical Builds</strong></p>
     <h1><strong>PORTFOLIO WEBPAGE</strong></h1>
-    <p>Passion keeps him going to achieve his preferred life.</p>
-    <p><strong>Let this activity be not referred as purely made by AI. The styles are only reused from previous, hard-coded activities to keep consistency, trademark and for easier identification!<br> - MJ Damian </strong></p>
+    <p class="header-subtitle">Passion keeps me going to achieve my preferred life.</p>
+
+    <div class="section header-note">
+      <p><strong>"Let this activity be not referred as made by AI. The styles are only reused from previous, hard-coded activities to keep consistency, trademark and for easier identification!"<br> — MJ Damian</strong></p>
+    </div>
   </header>
 
+  <!-- nav bar -->
   <nav aria-label="Primary Navigation">
     <div class="nav-group">
       <span class="nav-label">On This Page:</span>
@@ -27,17 +33,26 @@
 
     <div class="nav-group nav-group--pages">
       <span class="nav-label">Other Pages:</span>
-      <a href="Main.html" class="nav-btn nav-btn--page">Home</a>
+      <a href="index.html" class="nav-btn nav-btn--page">Home</a>
       <a href="Primary.html" class="nav-btn nav-btn--page">Academic</a>
+      <a href="Secondary.html" class="nav-btn nav-btn--page nav-btn--active" aria-current="page">Career</a>
     </div>
   </nav>
 
+  <!-- main stuff -->
   <div class="container">
 
+    <!-- job exp -->
     <div class="section" id="job-exp">
-      <h2><strong>Job Experience</strong></h2>
-      <p>Related work and internship experiences:</p>
-      <ul>
+      <div class="section-heading-row">
+        <div>
+          <p class="eyebrow-label"><strong>Work &amp; Internship</strong></p>
+          <h2><strong>Job Experience</strong></h2>
+        </div>
+        <p class="section-intro">Related work and internship experiences:</p>
+      </div>
+
+      <ul class="detail-list">
         <li><strong><a href="https://motorcentralgroup.com/" target="_blank" rel="noopener noreferrer">Motorcentral</a></strong>
           <ul>
             <li>Worked in the Cash Management Department.</li>
@@ -51,76 +66,103 @@
       </ul>
     </div>
 
+    <!-- it exp -->
     <div class="section" id="it-exp">
-      <h2 style="text-align: right;"><strong>I.T. Experiences</strong></h2>
-      <p style="text-align: right;">Hackathons, competitions, and collaborative tech experiences:</p>
+      <div class="section-heading-row">
+        <div>
+          <p class="eyebrow-label"><strong>Competitions &amp; Hackathons</strong></p>
+          <h2><strong>I.T. Experiences</strong></h2>
+        </div>
+        <p class="section-intro">Hackathons, competitions, and collaborative tech experiences:</p>
+      </div>
 
-      <table>
+      <table class="table">
         <caption><strong>I.T. Experiences</strong></caption>
-        <tr>
-          <th><strong>Description</strong></th>
-          <th><strong>I.T. Exp.</strong></th>
-        </tr>
-        <tr>
-          <td>A one-day competition to create a product-based solution to a given problem—building tech solutions to reach new people, places, and spaces.</td>
-          <td><strong>HACKLaguna 2026</strong></td>
-        </tr>
-        <tr>
-          <td>A two-day competition centered on creating an indie game aligned to a given theme, working with the team as the Project Manager.</td>
-          <td><strong>SikapTala - Game Jam 2026</strong></td>
-        </tr>
-        <tr>
-          <td>Worked on the backend, frontend, and UI/UX of the digitalized HR Applicant System.</td>
-          <td><strong>HR Applicant System</strong></td>
-        </tr>
-        <tr>
-          <td>Created a digital Point of Sale (POS) System with a functional user interface.</td>
-          <td><strong>Point of Sales System</strong></td>
-        </tr>
-        <tr>
-          <td>Developer, leader, and manager of the research study and the game produced.</td>
-          <td><strong>Memo-Math</strong></td>
-        </tr>
+        <thead>
+          <tr>
+            <th><strong>Description</strong></th>
+            <th><strong>I.T. Exp.</strong></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>A one-day competition to create a product-based solution to a given problem—building tech solutions to reach new people, places, and spaces.</td>
+            <td><strong>HACKLaguna 2026</strong></td>
+          </tr>
+          <tr>
+            <td>A two-day competition centered on creating an indie game aligned to a given theme, working with the team as the Project Manager.</td>
+            <td><strong>SikapTala - Game Jam 2026</strong></td>
+          </tr>
+          <tr>
+            <td>Worked on the backend, frontend, and UI/UX of the digitalized HR Applicant System.</td>
+            <td><strong>HR Applicant System</strong></td>
+          </tr>
+          <tr>
+            <td>Created a digital Point of Sale (POS) System with a functional user interface.</td>
+            <td><strong>Point of Sales System</strong></td>
+          </tr>
+          <tr>
+            <td>Developer, leader, and manager of the research study and the game produced.</td>
+            <td><strong>Memo-Math</strong></td>
+          </tr>
+        </tbody>
       </table>
     </div>
 
+    <!-- projects -->
     <div class="section" id="projects">
-      <h2><strong>My Projects</strong></h2>
-      <p>Featured systems, games, and software builds:</p>
+      <div class="section-heading-row">
+        <div>
+          <p class="eyebrow-label"><strong>Software &amp; Systems</strong></p>
+          <h2><strong>My Projects</strong></h2>
+        </div>
+        <p class="section-intro">Featured systems, games, and software builds:</p>
+      </div>
 
-      <table>
+      <table class="table">
         <caption><strong>Featured Projects</strong></caption>
-        <tr>
-          <th><strong>Project</strong></th>
-          <th><strong>Description</strong></th>
-        </tr>
-        <tr>
-          <td><strong>HACKLaguna 2026</strong></td>
-          <td>A one-day competition product-based solution developed to solve a real-world problem.</td>
-        </tr>
-        <tr>
-          <td><strong>SikapTala - Game Jam 2026</strong></td>
-          <td>An indie game developed during a two-day game jam, serving as the team's Project Manager.</td>
-        </tr>
-        <tr>
-          <td><strong>HR Applicant System</strong></td>
-          <td>A digitalized HR Applicant System built across backend, frontend, and UI/UX.</td>
-        </tr>
-        <tr>
-          <td><strong>Point of Sales System</strong></td>
-          <td>A digital Point of Sale (POS) System with a functional user interface.</td>
-        </tr>
-        <tr>
-          <td><strong>Memo-Math</strong></td>
-          <td>A General Mathematics memory game built to advance cognitive problem-solving skills.</td>
-        </tr>
+        <thead>
+          <tr>
+            <th><strong>Project</strong></th>
+            <th><strong>Description</strong></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>HACKLaguna 2026</strong></td>
+            <td>A one-day competition product-based solution developed to solve a real-world problem.</td>
+          </tr>
+          <tr>
+            <td><strong>SikapTala - Game Jam 2026</strong></td>
+            <td>An indie game developed during a two-day game jam, serving as the team's Project Manager.</td>
+          </tr>
+          <tr>
+            <td><strong>HR Applicant System</strong></td>
+            <td>A digitalized HR Applicant System built across backend, frontend, and UI/UX.</td>
+          </tr>
+          <tr>
+            <td><strong>Point of Sales System</strong></td>
+            <td>A digital Point of Sale (POS) System with a functional user interface.</td>
+          </tr>
+          <tr>
+            <td><strong>Memo-Math</strong></td>
+            <td>A General Mathematics memory game built to advance cognitive problem-solving skills.</td>
+          </tr>
+        </tbody>
       </table>
     </div>
 
+    <!-- tools -->
     <div class="section" id="tools">
-      <h2><strong>Tools</strong></h2>
-      <p>Development tools and IDEs:</p>
-      <ul>
+      <div class="section-heading-row">
+        <div>
+          <p class="eyebrow-label"><strong>Stack &amp; Environments</strong></p>
+          <h2><strong>Tools</strong></h2>
+        </div>
+        <p class="section-intro">Development tools and IDEs:</p>
+      </div>
+
+      <ul class="detail-list">
         <li><strong>Web Development:</strong> Komodo Edit</li>
         <li><strong>Python:</strong> PyCharm</li>
         <li><strong>C#:</strong> Visual Studio</li>
@@ -128,23 +170,37 @@
       </ul>
     </div>
 
+    <!-- github -->
     <div class="section" id="github">
-      <h2><strong>GitHub Link</strong></h2>
-      <p>View repositories and previous code projects on GitHub: <a href="https://github.com/quinnteryx" target="_blank" rel="noopener noreferrer" class="nav-btn">View GitHub Profile</a></p>
-      
+      <div class="section-heading-row">
+        <div>
+          <p class="eyebrow-label"><strong>Repositories</strong></p>
+          <h2><strong>GitHub Link</strong></h2>
+        </div>
+        <p class="section-intro">View repositories and previous code projects on GitHub:</p>
+      </div>
+
+      <div class="cta-group">
+        <a href="https://github.com/quinnteryx" target="_blank" rel="noopener noreferrer" class="nav-btn nav-btn--page">View GitHub Profile</a>
+      </div>
     </div>
 
+    <!-- bottom page links -->
     <div class="section2">
       <p>View other pages or go back on top</p>
-      <a href="#toppage" class="nav-btn">↑ Back to Top</a>
-      <a href="index.html" class="nav-btn nav-btn--page">Home</a>
-      <a href="Primary.html" class="nav-btn nav-btn--page">Academic</a>
+      <div class="footer-nav-actions">
+        <a href="#toppage" class="nav-btn">↑ Back to Top</a>
+        <a href="index.html" class="nav-btn nav-btn--page">Home</a>
+        <a href="Primary.html" class="nav-btn nav-btn--page">Academic</a>
+        <a href="Secondary.html" class="nav-btn nav-btn--page nav-btn--active">Career</a>
+      </div>
     </div>
 
   </div>
 
+  <!-- footer -->
   <footer>
-    <p>© 2026 Web-Portfolio | marquinjamesldamian@gmail.com</p>
+    <p>© 2026 Web-Portfolio | MJ Damian | marquinjamesldamian@gmail.com</p>
   </footer>
 
 </body>
